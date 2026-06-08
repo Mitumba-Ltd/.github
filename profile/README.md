@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mitumba.stanl.ink">
-    <img src="https://cloud.stanlink.online/mitumba/assets/images/brand/mitumba-textmark-processed.png" alt="Mitumba" height="60" />
+    <img src="https://github.com/Mitumba-Ltd/assets/blob/main/brand/mitumba-textmark.png" alt="Mitumba" height="60" />
   </a>
 </p>
 
